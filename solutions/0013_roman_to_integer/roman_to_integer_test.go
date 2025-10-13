@@ -16,6 +16,8 @@ func TestRomanToInt(t *testing.T) {
 
 		if res != integer {
 			t.Error("For roman ", roman, "expected ", integer, "but got ", res)
+		} else {
+			t.Logf("PASS: %s -> %d", roman, res)
 		}
 	}
 
