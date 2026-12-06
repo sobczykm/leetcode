@@ -6,8 +6,8 @@ type ListNode struct {
 }
 
 func mergeTwoLists(list1 *ListNode, list2 *ListNode) *ListNode {
-	dummy := &ListNode{}
-	current := dummy
+	result := &ListNode{}
+	current := result
 
 	for list1 != nil && list2 != nil {
 		if list1.Val < list2.Val {
@@ -24,5 +24,5 @@ func mergeTwoLists(list1 *ListNode, list2 *ListNode) *ListNode {
 	} else if list2 != nil {
 		current.Next = list2
 	}
-	return dummy.Next
+	return result.Next
 }
