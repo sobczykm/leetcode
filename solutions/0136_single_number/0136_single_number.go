@@ -1,16 +1,13 @@
 package sn
 
+import "fmt"
+
 func singleNumber(nums []int) int {
-	table := map[int]bool{}
+	result := 0
+
 	for _, num := range nums {
-		if _, exists := table[num]; exists {
-			delete(table, num)
-		} else {
-			table[num] = true
-		}
+		result ^= num
+		fmt.Println(result)
 	}
-	for key := range table {
-		return key
-	}
-	return 0
+	return result
 }

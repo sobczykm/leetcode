@@ -18,6 +18,7 @@ func TestSingleNumber(t *testing.T) {
 	}
 
 	for i, tc := range testCases {
+		t.Logf("TestCase %v %v", i, tc.input)
 		res := singleNumber(tc.input)
 		if !reflect.DeepEqual(res, tc.expected) {
 			t.Errorf("Test case %v, %v, expected %v, got %v", i, tc.input, tc.expected, res)
